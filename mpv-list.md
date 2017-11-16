@@ -1,8 +1,8 @@
-Eventbrite
++ FlyAKite
 
-Events
-Registration / Tickets
-Categories
-Bookmark events
-Bonus: Google Maps integration
-Bonus: Search
+  * Events
+  * Registration / Tickets
+  * Categories
+  * Bookmark events
+  * Bonus: Google Maps integration
+  * Bonus: Search
