@@ -1,9 +1,8 @@
 Welcome to the FlyAKite wiki!
 [FlyAKite] Heroku
 
-+[MVP list](mpv-list)
-
-+[Schema](schema)
++ [MVP list](mpv-list)
++ [Schema](schema)
 
 +[Routes](routes)
 
