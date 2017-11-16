@@ -1,3 +1,3 @@
 + app
-+  nav bar 
-+  search bar
+++ nav bar 
+++  search bar
