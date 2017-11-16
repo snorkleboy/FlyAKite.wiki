@@ -12,13 +12,22 @@
  * sign in
  * create event  
 
+
+
+
 + sign in page
+
+
+
 
 - event show page
  * search
  * picture and title/description
  * bigger description 
  * other events
+
+
+
 
 + profile page
  * my settings
