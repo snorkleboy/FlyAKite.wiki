@@ -7,14 +7,14 @@
  * footer
 
 
-+nav bar
+-nav bar
  * logo
  * sign in
  * create event  
 
 + sign in page
 
-+ event show page
+- event show page
  * search
  * picture and title/description
  * bigger description 
