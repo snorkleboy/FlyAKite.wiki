@@ -1,9 +1,9 @@
 + app
- * nav bar 
- * search bar
- * event list
- * categories 
- * footer
+*  * nav bar 
+*  * search bar
+*  * event list
+*  * categories 
+*  * footer
 
 -nav bar
  * logo
