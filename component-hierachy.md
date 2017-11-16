@@ -12,7 +12,7 @@
  * sign in
  * create event  
 
- + sign in page
++ sign in page
 
 + event show page
  * search
@@ -20,7 +20,7 @@
  * bigger description 
  * other events
 
-+profile page
++ profile page
  * my settings
  * my stuff
 
