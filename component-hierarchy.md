@@ -22,7 +22,7 @@
   * search 
   * event picture
   * short event description
-  * registration
+  * registration/ bookmark
   * fuller description
   * other events (reusable?)
 
