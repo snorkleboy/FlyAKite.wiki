@@ -8,7 +8,8 @@
 * * [?images?]
 * * [links?]
 * * body
-* * description1
+* * location
+* * description 1
 * * description 2
 * * date
 * * [tags?]
