@@ -15,6 +15,7 @@
 - event show page
 *  * search
 *  * picture and title/description
+*  * tickets?
 *  * bigger description 
 *  * other events
 
