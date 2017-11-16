@@ -3,11 +3,7 @@ Welcome to the FlyAKite wiki!
 
 + [MVP list](mpv-list)
 + [Schema](schema)
-
-+[Routes](routes)
-
-+[Sample State](sample-state)
-
-+[Component Hierarchy](component-hierachy)
-
-+[Wireframes](wireframes)
++ [Routes](routes)
++ [Sample State](sample-state)
++ [Component Hierarchy](component-hierarchy)
++ [Wireframes](wireframes)
