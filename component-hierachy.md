@@ -6,21 +6,21 @@
 *  * footer
 
 -nav bar
- * logo
- * sign in
- * create event  
+*  * logo
+*  * sign in
+*  * create event  
 
 + sign in page
 
 - event show page
- * search
- * picture and title/description
- * bigger description 
- * other events
+*  * search
+*  * picture and title/description
+*  * bigger description 
+*  * other events
 
 + profile page
- * my settings
- * my stuff
+*  * my settings
+*  * my stuff
 
 
 
