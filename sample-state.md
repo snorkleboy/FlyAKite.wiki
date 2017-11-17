@@ -1,6 +1,6 @@
 * users
- * you guys havnt taught us anything about how we log user in or track them
- * ?maybe some events ids or session tokens or database ids?
+  * you guys havnt taught us anything about how we log user in or track them
+  * ?maybe some events ids or session tokens or database ids?
 
 * events
   * id 
