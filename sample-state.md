@@ -3,27 +3,27 @@
  * ?maybe some events ids or session tokens or database ids?
 
 * events
- * id
- * author
- * [?images?]
- * [links?]
- * body
- * location
- * description 1
- * description 2
- * date
- * [tags?]
- * categories
+  * id 
+  * author
+  * [?images?]
+  * [links?]
+  * body
+  * location
+  * description 1
+  * description 2
+  * date
+  * [tags?]
+  * categories
 
 * images
- * id
- * url
+  * id
+  * url
 
 * links
- * id
- * url
+  * id
+  * url
 
 * categories
- * id
+  * id
 
 * probs some state variables
