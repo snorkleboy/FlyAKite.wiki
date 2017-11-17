@@ -2,25 +2,40 @@ FlyAKite routes
 
 Frontend Routes
 
-/login
-/signup
-/browse - homepage
+/signup  -(login in from navbar popup)
+/browse   -also main page
 /users/:userId - user profile
-/events/new - create a chirp
-/events/:chirpId - chirp show
-/events/:chirpId/edit - update a chirp
+/event/:eventID    -show page for specific event
+?*? /event/:userIF/:eventID    -show page for specific event open to only some
+/events/new -     -create event page
+/event/:userID/:eventID/edit -edit specific event
 
 API Endpoints
 
+
+*** if its a single page app it feels like it would be clearer to leave standard restful routes under their model nae and keep the api route reserved for non standard type requests such as searching. thoughts?
+
 users
 
-GET /api/users - returns the user information for the User Search feature
-POST /api/users - sign up
+
+POST /users - sign up
+POST /session -sign in
+?*? DELETE?
 
 Events
-GET /api/events/categories
-GET /api/events - returns relevant events (filtered by data/params)
-GET /api/events/:id - returns events
-POST /api/events - creates a event
-PATCH /api/events/:id - edit a event
-DELETE /api/events/:id - remove a event
+how should I do search?
+***
+GET ***api/events/?name={name} tag={tag} category={category}
+
+or
+
+GET /api/events/category
+GET /api/events/tag
+***
+
+GET /events -events
+GET /event/:id - returns event
+
+POST /events - creates a event
+PATCH /events/:id - edit a event
+DELETE /events/:id - remove a event
