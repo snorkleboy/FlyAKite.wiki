@@ -6,7 +6,7 @@ Frontend Routes
 + /browse   -also main page
 + /users/:userId - user profile
 + /event/:eventID    -show page for specific event
-+ ?*? /event/:userIF/:eventID    -show page for specific event open to only some
++ ?*? /event/:userID/:eventID    -show page for specific event open to only some
 + /events/new -     -create event page
 + /event/:userID/:eventID/edit -edit specific event
 
