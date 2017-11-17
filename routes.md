@@ -29,8 +29,8 @@ is this how to search?
 GET api/events/?name={name} tag={tag} category={category}
 
 should I also have a GET for 
-GET events/categoryID
-GET events/TAG
+GET events/categoryID and 
+GET events/tagID
 ***
 
 + GET /events -events
