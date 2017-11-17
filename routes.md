@@ -8,7 +8,7 @@ Frontend Routes
 + /event/:eventID    -show page for specific event
 + ?*? /event/:userID/:eventID    -show page for specific event open to only some
 + /events/new -     -create event page
-+ /event/:userID/:eventID/edit -edit specific event
++ /event/event/:eventID/edit -edit specific event
 
 API Endpoints
 
@@ -26,7 +26,7 @@ Events
 
 is this how to search?
 ***
-GET api/events/?name={name} tag={tag} category={category}
+GET api/events/search/?name={name} tag={tag} category={category}
 
 should I also have a GET for 
 GET events/categoryID and 
