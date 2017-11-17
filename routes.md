@@ -2,13 +2,13 @@ FlyAKite routes
 
 Frontend Routes
 
-/signup  -(login in from navbar popup)
-/browse   -also main page
-/users/:userId - user profile
-/event/:eventID    -show page for specific event
-?*? /event/:userIF/:eventID    -show page for specific event open to only some
-/events/new -     -create event page
-/event/:userID/:eventID/edit -edit specific event
++ /signup  -(login in from navbar popup)
++ /browse   -also main page
++ /users/:userId - user profile
++ /event/:eventID    -show page for specific event
++ ?*? /event/:userIF/:eventID    -show page for specific event open to only some
++ /events/new -     -create event page
++ /event/:userID/:eventID/edit -edit specific event
 
 API Endpoints
 
@@ -18,12 +18,12 @@ API Endpoints
 users
 
 
-POST /users - sign up
-POST /session -sign in
-?*? DELETE?
++ POST /users - sign up
++ POST /session -sign in
++ ?*? DELETE?
 
 Events
-how should I do search?
++ how should I do search?
 ***
 GET ***api/events/?name={name} tag={tag} category={category}
 
@@ -33,9 +33,9 @@ GET /api/events/category
 GET /api/events/tag
 ***
 
-GET /events -events
-GET /event/:id - returns event
++ GET /events -events
++ GET /event/:id - returns event
 
-POST /events - creates a event
-PATCH /events/:id - edit a event
-DELETE /events/:id - remove a event
++ POST /events - creates a event
++ PATCH /events/:id - edit a event
++ DELETE /events/:id - remove a event
