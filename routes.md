@@ -13,7 +13,7 @@ Frontend Routes
 API Endpoints
 
 
-*** if its a single page app it feels like it would be clearer to leave standard restful routes under their model nae and keep the api route reserved for non standard type requests such as searching. thoughts?
+*** if its a single page app it feels like it would be clearer to leave standard restful routes under their model name and keep the api route reserved for non standard type requests such as searching. thoughts?
 
 users
 
