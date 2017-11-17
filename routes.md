@@ -23,14 +23,13 @@ users
 + ?*? DELETE?
 
 Events
-+ how should I do search?
+ is this how to search?
 ***
-GET ***api/events/?name={name} tag={tag} category={category}
+GET api/events/?name={name} tag={tag} category={category}
 
-or
-
-GET /api/events/category
-GET /api/events/tag
+should I also have a GET for 
+GET events/categoryID
+GET events/TAG
 ***
 
 + GET /events -events
