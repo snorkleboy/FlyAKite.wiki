@@ -23,7 +23,8 @@ users
 + ?*? DELETE?
 
 Events
- is this how to search?
+
+is this how to search?
 ***
 GET api/events/?name={name} tag={tag} category={category}
 
