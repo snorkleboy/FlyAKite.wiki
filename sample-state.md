@@ -82,12 +82,12 @@
     loading: true/false,
 
     selected: [1,2,3,4,5,6],
-    //these are event ids. if someone searches for event matching to name "dragon" and in outdoor, 
+    "//these are event ids. if someone searches for event matching to name "dragon" and in outdoor, 
     //replace the state.ui.selected slice with the result of filtering of state.entities.events for those in 
     //outdoor category whose name has dragon. This way we wont requery for the index every time someone does a 
     //search or goes back a page from a search 
     //          
-  ?? // do I need to store by what I was filtering i previous state to allow going back a page to work?
+  ?? // do I need to store by what I was filtering i previous state to allow going back a page to work?"
   },
   errors: {
     login: ["Incorrect username/password combination"],
