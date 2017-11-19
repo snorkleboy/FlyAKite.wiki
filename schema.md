@@ -2,10 +2,9 @@
 users
 | column name   | data type     | detials       |
 | ------------- | ------------- | ------------- |
-| id            | int  | not null indexed  |
-| session token  | string  | ??allow nil  |
-| registered events  | string  | ??allow nil  |
-| password_digest| string| not null indexed?|
+| id            | int           | not null      |
+| session token | string        | ??allow nil   |
+| password_digest| string       | not null      |
 
 
 events
