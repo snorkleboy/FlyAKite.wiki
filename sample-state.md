@@ -100,7 +100,7 @@
 ```json
 
     store.ui.selected are event ids. if someone searches for event matching to name dragon and in outdoor, 
-    replace the state.ui.selected slice with the result of filtering of state.entities.events for those in 
+    replace the state.ui.selected slice with the result of filtering of state.events for those in 
     outdoor category whose name has dragon. This way we wont requery for the index every time someone does a 
     search or goes back a page from a search "
               
