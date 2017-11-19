@@ -1,32 +1,43 @@
-+ app
-  * nav bar
-  * search bar
-  * event list  (reuseable?)
-  * categories
-  * footer
+* root
+  + app
+    * nav bar
+    * event list
+    * categories
+    * tags
+   
 
 + nav bar
   * logo
   * browse
-  * sign in
+  * profile
+    + sign in buttons
+    + or profile options
   * create a event
+  * route: all but signup
+  * state: session[:currentuser]
 
-+ search bar
-  * maps/location integration?
 
 + event list
-  * picture
-  * description
+  * event list item
+     * picture
+     * description
+   * route: /events
+   * state: events[state.selected: [eventid1...eventidN]]
+      * event list will use array of selected event id's to create ordered list of events, allow filtering, and minimize http requests
 
 + event show page
-  * search 
-  * event picture
-  * short event description
-  * registration/ bookmark
-  * fuller description
-  * other events (reusable?)
+  * event list item
+  * full description
+    +  registration
+    +  bookmarking
+    +  dates
+    +  big description
+  * route: /event/:eventid
+    * currentuser.id must === event.author.id
+  * state: session
 
-+ profile
-  * settings
-  * my stuff
++ event list item
+   * img
+   * description
+    * state: event[params.eventid]
 
