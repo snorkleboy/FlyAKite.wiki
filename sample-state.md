@@ -1,3 +1,4 @@
+```json
 {
   entities: {
     events: {
@@ -100,3 +101,4 @@
     }
   }
 }
+```json
