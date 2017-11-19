@@ -33,9 +33,8 @@
         startdate:234234314323425,
         enddate: 2343242342345453,
         registeredusers:[3,4,5,6],
-      },
-
-    },
+      }
+    }
     users: {
       11: {
         id: 11,
