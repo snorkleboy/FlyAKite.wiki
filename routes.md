@@ -4,23 +4,19 @@ Frontend Routes
 
 + /signup  -(login in from navbar popup)
 + /browse   -also main page
-+ /users/:userId - user profile
 + /event/:eventID    -show page for specific event
-+ ?*? /event/:userID/:eventID    -show page for specific event open to only some
 + /events/new -     -create event page
-+ /event/event/:eventID/edit -edit specific event
++ /event/edit/:eventID -edit specific event
 
 API Endpoints
 
 
-*** if its a single page app it feels like it would be clearer to leave standard restful routes under their model name and keep the api route reserved for non standard type requests such as searching and ajax calls to other sites. thoughts?
-
 users
 
 
-+ POST /users - sign up
-+ POST /session -sign in
-+ ?*? DELETE?
++ POST api/users - sign up
++ POST api/session -sign in
++ DELETE api/session -signout
 
 Events
 
@@ -34,9 +30,11 @@ GET events/tagID
 
 ***
 
-+ GET /events -events
-+ GET /event/:id - returns event
++ GET api/events/
 
-+ POST /events - creates a event
-+ PATCH /events/:id - edit a event
-+ DELETE /events/:id - remove a event
+???+ get api/events/?lim=10  get 10 events
++ GET api/event/:id - returns event
+
++ POST api/events - creates a event
++ PATCH api/events/:id - edit a event
++ DELETE api/events/:id - remove a event
