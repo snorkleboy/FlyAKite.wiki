@@ -5,11 +5,11 @@
 | Content Cell  | Content Cell  |
 
 users
-| column name   | data type     | 
-| ------------- | ------------- | 
-| id            | int           | 
-| session token | string        | 
-| password_digest| string       | 
+| Column name   | Data type     | Details       |
+| ------------- | ------------- | ------------- |
+| id            | int           | not null      |
+| session token | string        | ??allow nil   |
+| password_digest| string       | not null      |
 
 events
 | column name   | data type     | detials       |
