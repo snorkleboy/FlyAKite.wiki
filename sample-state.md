@@ -94,6 +94,8 @@
     "currentUser": {
       id: 57,
       username: "blue_hawk",
+      registeredEvents: [1,2,3]
+      bookmarkedEvents:[2,3,4]
     }
   }
 }
