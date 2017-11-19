@@ -34,13 +34,13 @@
         enddate: 2343242342345453,
         registeredusers:[3,4,5,6],
       }
-    }
+    },
     users: {
       11: {
         id: 11,
         username: "blue_macaw",
 
-      }
+      },
       23: {
         id: 23,
         username: "blue_parakeet",
@@ -56,26 +56,26 @@
            categoryid:1,
            name: outdoor,
            //total events under this category,
-         }
+         },
        2:{
            categoryid:2,
            name: indoor,
            //total events under this category,
          }
-   }
+   },
 //probably bonus
   tags:{
         1:{
             tagid: 1,
             name: "flyakite",
             //total under this tag,
-           }
+           },
         2:{
             tagid: 2,
             name: "toogoodtobetrue",
             //total under this tag,
            }
-   }
+   },
           
 
   ui: {
