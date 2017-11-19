@@ -32,6 +32,15 @@ usereventRegistrations JoinsTable
 |userId | int| not null|
 |eventid| int | not null|
 
+usereventBookMarks JoinsTable
+
+| column name   | data type     | detials       |
+| ------------- | ------------- | ------------- |
+| id            | int  | not null indexed  |
+|userId | int| not null|
+|eventid| int | not null|
+
+
 category
 
 | column name   | data type     | detials       |
