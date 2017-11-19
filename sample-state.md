@@ -3,9 +3,9 @@
     "events": {
       1: {
         id:1,
-        imgurl: something.com,
-        img2url: something.com,
-        category: catId,
+        imgurl: "something.com",
+        img2url: "something.com",
+        category: 2,
         descriptionintro: "come join kite community",
         descriptionfull:  "longest running kite organizaiton is back with 3000th anual kite convention. meet 
                             here, do this, synergize dreams and destiny.",
@@ -15,8 +15,9 @@
       },
       2: {
         id:2,
-        imgurl: something1.com,
-        img2url: something2.com,
+        imgurl: "something1.com",
+        img2url: "something2.com",
+        category: 2,
         descriptionintro: "join comon, its the kite community",
         descriptionfull:  "planes, trains, and kites. no planes or trains though. ",
         startdate: 2343445455,
@@ -25,8 +26,8 @@
       },
       3: {
         id:3,
-        imgurl: something3.com,
-        img2url: something3.com,
+        imgurl: "something3.com",
+        img2url: "something3.com",
         descriptionintro: "third kite community",
         descriptionfull:  "dragon kites brawl against bear kites. meet at top of tallest building by the 
                            largest mountain behind the darkest forrest.",
@@ -54,13 +55,13 @@
   "categories":{
        1:{
            categoryid:1,
-           name: outdoor,
-           //total events under this category,
+           name: "outdoor",
+           "//total events under this category,"
          },
        2:{
            categoryid:2,
-           name: indoor,
-           //total events under this category,
+           name: "indoor",
+          " //total events under this category,"
          }
    },
 //probably bonus
@@ -68,18 +69,18 @@
         1:{
             tagid: 1,
             name: "flyakite",
-            //total under this tag,
+            "//total under this tag,"
            },
         2:{
             tagid: 2,
             name: "toogoodtobetrue",
-            //total under this tag,
+            "//total under this tag,"
            }
    },
           
 
   "ui": {
-    loading: true/false,
+    loading: "true/false,"
 
     selected: [1,2,3,4,5,6],
     "//these are event ids. if someone searches for event matching to name '"dragon"' and in outdoor, 
