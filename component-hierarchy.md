@@ -22,8 +22,8 @@
      * picture
      * description
    * route: /events
-   * state: events[state.selected: [eventid1...eventidN]]
-      * event list will use array of selected event id's to create ordered list of events, allow filtering, and minimize http requests
+   * state: state.events[state.ui.selected]
+      * event list will use array of selected event id's to create ordered list of events, allowing filtering, and minimizing http requests to see different slices of the index. 
 
 + event show page
   * event list item
