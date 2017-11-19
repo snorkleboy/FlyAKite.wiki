@@ -1,6 +1,5 @@
 ```json
 {
-  entities: {
     events: {
       1: {
         id:1,
