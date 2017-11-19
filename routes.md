@@ -47,6 +47,8 @@ I am thinking of trying to get the index only once, and otherwise my front end w
 components will have to check if they already have data onmount in store and only otherwise fetch data. This may cause some bugs with viewing a event of outdoor category and then going to indexpage/?category=outoor
 as it will have one event in store.
 
+edit- best solution I guess is to just put loaded:booloean into the store.ui
+
 one solution I can come up with is to put the fetching of events and event related data into a hidden component on the root url which gets the full index and then disables itself. that way any route on my site will start off by getting the index and after that my front end should not need it again. (I dont think eventbrite is the kind of site where you need second to second updates of events) 
 
 alternitevely I could have my backend send over a length value for the total number of something I could have my back end check against to tell whether it has a copy of the index. For example you would only have an entry for every category in the store if you had downloaded the full index, 
