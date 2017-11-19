@@ -1,6 +1,6 @@
 ```json
 {
-    events: {
+    "events": {
       1: {
         id:1,
         imgurl: something.com,
@@ -35,7 +35,7 @@
         registeredusers:[3,4,5,6],
       }
     },
-    users: {
+    "users": {
       11: {
         id: 11,
         username: "blue_macaw",
@@ -51,7 +51,7 @@
       }
     }
   },
-  categories:{
+  "categories":{
        1:{
            categoryid:1,
            name: outdoor,
@@ -64,7 +64,7 @@
          }
    },
 //probably bonus
-  tags:{
+  "tags":{
         1:{
             tagid: 1,
             name: "flyakite",
@@ -78,7 +78,7 @@
    },
           
 
-  ui: {
+  "ui": {
     loading: true/false,
 
     selected: [1,2,3,4,5,6],
@@ -89,12 +89,12 @@
     //          
   ?? // do I need to store by what I was filtering i previous state to allow going back a page to work?"
   },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    eventpage: ["event date cannot be blank"],
+  "errors": {
+    "login": ["Incorrect username/password combination"],
+    "eventpage": ["event date cannot be blank"],
   },
-  session: {
-    currentUser: {
+  "session": {
+    "currentUser": {
       id: 57,
       username: "blue_hawk",
     }
