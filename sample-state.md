@@ -81,7 +81,7 @@
 
   "ui": {
     loading: "true/false,"
-
+    indexLoaded: "true/false'
     selected: [1,2,3,4,5,6],
     "//these are event ids. if someone searches for event matching to name '"dragon"' and in outdoor, 
     //replace the state.ui.selected slice with the result of filtering of state.entities.events for those in 
