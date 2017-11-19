@@ -5,6 +5,7 @@
 | Content Cell  | Content Cell  |
 
 users
+
 | Column name   | Data type     | Details       |
 | ------------- | ------------- | ------------- |
 | id            | int           | not null      |
@@ -12,6 +13,7 @@ users
 | password_digest| string       | not null      |
 
 events
+
 | column name   | data type     | detials       |
 | ------------- | ------------- | ------------- |
 | id            | int  | not null indexed  |
@@ -27,6 +29,7 @@ events
 | largeimageURL| string| not null|
 
 usereventRegistrations JoinsTable
+
 | column name   | data type     | detials       |
 | ------------- | ------------- | ------------- |
 | id            | int  | not null indexed  |
@@ -34,6 +37,7 @@ usereventRegistrations JoinsTable
 |eventid| int | not null|
 
 category
+
 | column name   | data type     | detials       |
 | ------------- | ------------- | ------------- |
 | id            | int  | not null indexed  |
@@ -43,8 +47,18 @@ category
 
 ???
 tag
+
 | column name   | data type     | detials       |
 | ------------- | ------------- | ------------- |
 | id            | int  | not null indexed  |
 | name| string | not null |
 | length? | int | not null|??
+
+tagevent joins table
+
+| column name   | data type     | detials       |
+| ------------- | ------------- | ------------- |
+| id            | int  | not null  |
+| event id| int| not null |
+| tagid | int | not null|
+
