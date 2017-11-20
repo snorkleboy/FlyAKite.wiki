@@ -26,5 +26,10 @@
     * Smooth, bug-free navigation
     * Adequate and appropriate seeds to demonstrate the feature
 
-  * Bonus: Google Maps integration
   * Bonus: Search
+  * Bonus: Google Maps integration
+  * websocket and list of current users, maybe messenging
+  * transitions/ animations
+  * cacheing 
+ 
+  
