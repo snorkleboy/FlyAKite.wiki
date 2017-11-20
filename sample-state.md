@@ -7,8 +7,7 @@
         img2url: "something.com",
         category: 2,
         descriptionintro: "come join kite community",
-        descriptionfull:  "longest running kite organizaiton is back with 3000th anual kite convention. meet 
-                            here, do this, synergize dreams and destiny.",
+        descriptionfull:  "longest running kite organizaiton is back with 3000th anual kite convention. meet here, do this, synergize dreams and destiny." ,
         startdate: 12314323425,
         enddate: 1232342345453,
         registeredusers:[1,2,3,4,5,6],
@@ -29,8 +28,7 @@
         imgurl: "something3.com",
         img2url: "something3.com",
         descriptionintro: "third kite community",
-        descriptionfull:  "dragon kites brawl against bear kites. meet at top of tallest building by the 
-                           largest mountain behind the darkest forrest.",
+        descriptionfull:  "dragon kites brawl against bear kites. meet at top of tallest building by the largest mountain behind the darkest forrest.",
         startdate:234234314323425,
         enddate: 2343242342345453,
         registeredusers:[3,4,5,6],
