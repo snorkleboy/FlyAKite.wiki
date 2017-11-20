@@ -1,4 +1,4 @@
-```json
+```javascript
 {
     "events": {
       1: {
