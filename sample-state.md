@@ -78,8 +78,8 @@
 //end bonus
 
   "ui": {
-    loading: "true/false,"
-    indexLoaded: "true/false'
+    loading: "true/false",
+    indexLoaded: "true/false",
     selected: [1,2,3,4,5,6],
     
 
