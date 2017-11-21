@@ -8,7 +8,7 @@
 
 + nav bar
  * [browse,profile, create event] button list
-    * needs current user info, displays either a signup/login button or a browse link, profile link(which lets you select to see your bookmarked or registered events), and a create event link/.
+    * needs current user info
     * rendered on all routes other than /signup
 
 + event list container
