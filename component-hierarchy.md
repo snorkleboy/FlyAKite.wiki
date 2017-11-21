@@ -7,9 +7,10 @@
    
 
 + nav bar
- * [browse,profile, create event] button list
-    * needs current user info
-    * rendered on all routes other than /signup
+  * [browse,profile, create event] button list
+     * needs current user info
+     * rendered on all routes other than /signup
+        * profile might become its own component that will render either profile/signout buttons or login/signup buttons. would be passed current user info from navbar
 
 + event list container
  * route: /index/?params
