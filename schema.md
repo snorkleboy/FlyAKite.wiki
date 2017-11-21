@@ -25,7 +25,7 @@ events
 | smallimageURL| string| not null|
 | largeimageURL| string| not null|
 
-usereventRegistrations JoinsTable
+Registrations JoinsTable
 
 | column name   | data type     | detials       |
 | ------------- | ------------- | ------------- |
@@ -33,7 +33,7 @@ usereventRegistrations JoinsTable
 |userId | int| not null|
 |eventid| int | not null|
 
-usereventBookMarks JoinsTable
+BookMarks JoinsTable
 
 | column name   | data type     | detials       |
 | ------------- | ------------- | ------------- |
