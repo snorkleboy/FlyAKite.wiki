@@ -62,27 +62,9 @@
           " //total events under this category,"
          }
    },
-//probably bonus
-  "tags":{
-        1:{
-            tagid: 1,
-            name: "flyakite",
-            "//total under this tag,"
-           },
-        2:{
-            tagid: 2,
-            name: "toogoodtobetrue",
-            "//total under this tag,"
-           }
-   },
-//end bonus
-
   "ui": {
     loading: "true/false",
     indexLoaded: "true/false",
-    selected: [1,2,3,4,5,6],
-    
-
   },
   "errors": {
     "login": ["Incorrect username/password combination"],
@@ -98,17 +80,4 @@
   }
 }
 ```
-
-    store.ui.selected are event ids. if someone searches for event matching to name dragon and in outdoor, 
-    replace the state.ui.selected slice with the result of filtering of state.events for those in 
-    outdoor category whose name has dragon. This way we wont requery for the index every time someone does a 
-    search or goes back a page from a search "
-
-    store.ui.loadedindex is to store whether or not the user has made an initial load of the index, so that if 
-    someone goes to an event show page and back to the index there will be an easy way to know if the user has 
-     a a full list of events. 
-
-    - alternitevely I could do store and send over lengths of some tables so my front end would be able to have 
-      something to check against, or I could have my front end send over a length of what the front end has as 
-       a parameter to the back end so that it wont hit the database if the front/back lengths match. 
               
