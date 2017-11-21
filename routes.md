@@ -4,9 +4,8 @@ Frontend Routes
 
 + /signup  -(redirected to signup page if trying to create, edit, bookmark or register event)
 
-+ /index/?name=null category=null  - default case that shows all events
-+ /index/?name={name} category={category.id} - shows events matching name or category
-
++ /index   -all events
++ /index/category/:category.id - shows only events from category
 + /events/:eventID     -show page for specific event
 + /events/new -        -create event page
 + /event/edit/:eventID -edit specific event
@@ -30,3 +29,10 @@ Events
 
 category
 + GET api/categorys -returns all categories
+
+bonus routes:
++ /index/?name=null category=null  - default case that shows all events
++ /index/?name={name} category={category.id} - shows events matching name or category
+
+possible bonus routes
++ /index/?name=null&category=null&page=3&num=10   - only display a small number of matching events at a time. This would result in many more ajax calls but for much less data each time.  is fetching the whole index once but only once better than fechting half the index over a multitude of calls? 
