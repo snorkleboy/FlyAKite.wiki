@@ -9,7 +9,8 @@
         description:  "longest running kite organizaiton is back with 3000th anual kite convention. meet here, do this, synergize dreams and destiny." ,
         startdate: 12314323425,
         enddate: 1232342345453,
-        registeredusers:[1,2,3,4,5,6],
+        registeredUsers: 10,
+        CurrentUserReg:false
       },
       2: {
         id:2,
@@ -19,7 +20,8 @@
         description:  "planes, trains, and kites. no planes or trains though. ",
         startdate: 2343445455,
         enddate: 3453455453,
-        registeredusers:[1],
+        registeredUsers: 6,
+        CurrentUserReg:true
       },
       3: {
         id:3,
@@ -28,7 +30,8 @@
         description:  "dragon kites brawl against bear kites. meet at top of tallest building by the largest mountain behind the darkest forrest.",
         startdate:234234314323425,
         enddate: 2343242342345453,
-        registeredusers:[3,4,5,6],
+        registeredUsers: 10,
+        CurrentUserReg:false
       }
     },
     "users": {
