@@ -7,7 +7,7 @@ users
 | id            | int           | not null      |
 | session token | string        | ??allow nil   |
 | password_digest| string       | not null      |
-| uysername| string       | not null      |
+| username| string       | not null      |
 
 events
 
