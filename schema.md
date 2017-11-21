@@ -51,20 +51,5 @@ category
 | length? | int | not null|??
 
 
-???
-tag
 
-| column name   | data type     | detials       |
-| ------------- | ------------- | ------------- |
-| id            | int  | not null indexed  |
-| name| string | not null |
-| length? | int | not null|??
-
-tagevent joins table
-
-| column name   | data type     | detials       |
-| ------------- | ------------- | ------------- |
-| id            | int  | not null  |
-| event id| int| not null |
-| tagid | int | not null|
 
