@@ -3,41 +3,33 @@
     * nav bar
     * event list
     * categories
-    * tags
+
    
 
 + nav bar
-  * logo
-  * browse
-  * profile
-    + sign in buttons
-    + or profile options
-  * create a event
-  * route: all but signup
-  * state: session[:currentuser]
+ * [browse,profile, create event] button list
+    * needs current user info, displays either a signup/login button or a browse link, profile link(which lets you select to see your bookmarked or registered events), and a create event link/.
+    * rendered on all routes other than /signup
 
-
-+ event list
-  * event list item
-     * picture
-     * description
-   * route: /events
-   * state: state.events[state.ui.selected]
-      * event list will use array of selected event id's to create ordered list of events, allowing filtering, and minimizing http requests to see different slices of the index. 
++ event list container
+ * route: /index/?params
+  * event list
+    * event list item
+    * 
+    * gets events from container and renders eventListItems for each one it gets
+    * gets index on mount, displays from events loaded into state using query params
+  * categories
+    * gets categories from container, displays them in a horizontal list as links that change query params of index page
+   
 
 + event show page
-  * event list item
-  * full description
-    +  registration
-    +  bookmarking
-    +  dates
-    +  big description
-  * route: /event/:eventid
-    * currentuser.id must === event.author.id
-  * state: session
+  * event list item 
+  * description
+  * route: /events/:eventid
+    * redirect if current_user !== author
 
 + event list item
-   * img
+   * img/link to show page
    * description
-    * state: event[params.eventid]
+   
 
