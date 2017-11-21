@@ -5,7 +5,7 @@ Frontend Routes
 + /signup  -(redirected to signup page if trying to create, edit, bookmark or register event)
 
 + /index/?name=null category=null  - default case that shows all events
-+ /index/?name={name} category={category} - shows events matching name or category
++ /index/?name={name} category={category.id} - shows events matching name or category
 
 + /events/:eventID     -show page for specific event
 + /events/new -        -create event page
