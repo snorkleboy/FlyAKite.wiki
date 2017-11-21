@@ -14,11 +14,14 @@ Frontend Routes
 API Endpoints
 
 users
+
 + POST api/users - sign up
 + POST api/session -sign in
 + DELETE api/session -signout
 + Get api/users - get users
+
 Events
+
 + GET api/events/ - gets all events
 + GET api/event/:id - returns specific event
 + POST api/events - creates a event
