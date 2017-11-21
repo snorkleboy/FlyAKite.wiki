@@ -4,7 +4,6 @@
       1: {
         id:1,
         imgurl: "something.com",
-        img2url: "something.com",
         category: 2,
         Header: "come join kite community",
         description:  "longest running kite organizaiton is back with 3000th anual kite convention. meet here, do this, synergize dreams and destiny." ,
@@ -15,7 +14,6 @@
       2: {
         id:2,
         imgurl: "something1.com",
-        BigImage: "something2.com",
         category: 2,
         Header: "join comon, its the kite community",
         description:  "planes, trains, and kites. no planes or trains though. ",
@@ -26,7 +24,6 @@
       3: {
         id:3,
         imgurl: "something3.com",
-        img2url: "something3.com",
         Header: "third kite community",
         description:  "dragon kites brawl against bear kites. meet at top of tallest building by the largest mountain behind the darkest forrest.",
         startdate:234234314323425,
