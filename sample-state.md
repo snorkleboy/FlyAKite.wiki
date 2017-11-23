@@ -11,6 +11,10 @@
         enddate: 1232342345453,
         registeredUsers: 10,
         CurrentUserReg:false
+        location: {
+                    areaCode:925,
+                    city: lafayette,
+                  }
       },
       2: {
         id:2,
