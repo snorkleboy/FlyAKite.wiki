@@ -21,7 +21,6 @@ events
 |categoryid| int | not null|
 |Header| string| not null|
 | description| string| not null|
-
 | imageURL| string| not null|
 
 Registrations JoinsTable
