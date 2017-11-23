@@ -1,5 +1,5 @@
 Welcome to the FlyAKite wiki!
-[https://flyakite.herokuapp.com] Heroku
+[Heroku link](https://flyakite.herokuapp.com)
 
 + [MVP list](mpv-list)
 + [Schema](schema)
