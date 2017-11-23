@@ -19,11 +19,10 @@ events
 | start date| date or integer| not null|
 | end date | date or integer| not null|
 |categoryid| int | not null|
-| tag id? | int | allow null|
-|descriptionintro| string| not null|
-| descriptionfull| string| not null|
-| smallimageURL| string| not null|
-| largeimageURL| string| not null|
+|Header| string| not null|
+| description| string| not null|
+
+| imageURL| string| not null|
 
 Registrations JoinsTable
 
