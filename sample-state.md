@@ -1,6 +1,5 @@
 ```json
 {
-const a = {
     "events": {
         "byIds": {
             1: {
