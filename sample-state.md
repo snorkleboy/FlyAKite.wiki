@@ -1,4 +1,4 @@
-```javascript
+```json
 {
    "events": {byIds:{
       1: {
