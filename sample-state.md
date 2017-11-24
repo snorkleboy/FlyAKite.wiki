@@ -1,5 +1,6 @@
 ```json
 {
+{
    "events": {
 "byIds":{
       1: {
@@ -11,7 +12,7 @@
         startdate: 12314323425,
         enddate: 1232342345453,
         registeredUsers: 10,
-        CurrentUserReg:false
+        CurrentUserReg:false,
         location: {
                     areaCode:925,
                     city: lafayette,
@@ -38,8 +39,8 @@
         registeredUsers: 10,
         CurrentUserReg:false
       }
-    }
-   "order":[1,4,3,5,6,7]
+    },
+   "order": [1,4,3,5,6,7],
     },
     "users": {
       11: {
@@ -55,18 +56,15 @@
         id: 25,
         username: "blue_toucan",
       }
-    }
-  },
+    },
   "categories":{
        1:{
            categoryid:1,
            name: "outdoor",
-           "//total events under this category,"
          },
        2:{
            categoryid:2,
            name: "indoor",
-          " //total events under this category,"
          }
    },
   "ui": {
@@ -81,10 +79,10 @@
     "currentUser": {
       id: 57,
       username: "blue_hawk",
-      registeredEvents: [1,2,3]
+      registeredEvents: [1,2,3],
       bookmarkedEvents:[2,3,4]
     }
   }
-}
+};
 ```
               
