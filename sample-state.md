@@ -1,6 +1,7 @@
 ```json
 {
-   "events": {byIds:{
+   "events": {
+"byIds":{
       1: {
         id:1,
         imgurl: "something.com",
@@ -38,7 +39,7 @@
         CurrentUserReg:false
       }
     }
-   order:[1,4,3,5,6,7]
+   "order":[1,4,3,5,6,7]
     },
     "users": {
       11: {
